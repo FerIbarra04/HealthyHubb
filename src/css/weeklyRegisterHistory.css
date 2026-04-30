@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+/*BOTONES 16 font-family: 'DM Sans', sans-serif;*/
+
+body {
+     background-color: #F7F9FA;
+     /* Cambia el color de fondo del cuerpo a gris claro */
+ }
+
+ .header {
+    display: flex;
+    justify-content: space-between; /* Distribuye el espacio entre los elementos */
+    align-items: center; /* Centra los elementos verticalmente */
+    background-color: white; /* Fondo blanco */
+    margin-top: 0px;
+    height: 70px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-bottom-right-radius: 20px; /* Radio de 10 píxeles para la esquina inferior derecha */
+    border-bottom-left-radius: 20px; /* Radio de 10 píxeles para la esquina inferior izquierda */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2); 
+  
+  }
+  .home img{
+    height: 30px;
+    width: auto;
+    margin-left: 25px;    
+  }
+    .logo {
+      /* Convierte el contenedor del logotipo en un contenedor flexible */
+      display: flex;
+      align-items: center; /* Centra los elementos verticalmente */
+      background-color: #ffffff;
+      margin-right: 30px;
+  
+    }
+    .logo img {
+      height: 45px;
+    }  
+.title {
+    font-size: 33px;
+    font-family: 'Arapey', serif;
+    color: #096B30;
+    text-align: center;
+}
+
+.linea {
+    border: 2px solid #000;
+    width: 100%;
+    margin: 10px 0;
+}
+.topic{
+    font-family: 'Arapey', serif;
+    font-size: 20px;
+  }
+  .informacion{
+    font-family: 'Belleza', sans-serif;
+    margin-left: 10px;
+    font-size: 20px;
+
+  }
+  .wr-history-container{
+    display: flex;
+    margin: 70px;
+  }
+  .wr-entry {
+    margin-bottom: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Agrega sombra */
+    width: 250px;
+    border-radius: 15px;
+    margin-right: 70px;
+}

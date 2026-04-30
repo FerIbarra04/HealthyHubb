@@ -1,0 +1,24 @@
+<script>
+    // Hacer la solicitud a la API de Node.js
+    fetch('http://10.100.1.40:3000/version1')
+        .then(response => response.json())
+        .then(data => {
+            // Data es el array de opiniones que recibes de la API
+            const opinionesContainer = document.getElementById('opinions');
+
+            // Iterar sobre cada opinión y crear elementos HTML para mostrarlas
+            data.forEach(opinion => {
+                const h2 = document.createElement('h2');
+                h2.textContent = opinion.name;
+
+                const p = document.createElement('p');
+                p.textContent = `"${opinion.opinion}"`;
+
+                opinionesContainer.appendChild(h2);
+                opinionesContainer.appendChild(p);
+            });
+        })
+        .catch(error => {
+            console.error('Error al obtener las opiniones:', error);
+        });
+</script>

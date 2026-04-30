@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+/*BOTONES 16 font-family: 'DM Sans', sans-serif;*/
+
+*{
+  margin: 0%;
+}
+body {
+  background-color: #F3F3F3; /* Cambia el color de fondo del cuerpo a gris claro */
+  overflow: hidden;
+  
+}
+
+.header {
+  display: flex;
+  justify-content: space-between; /* Distribuye el espacio entre los elementos */
+  align-items: center; /* Centra los elementos verticalmente */
+  background-color: white; /* Fondo blanco */
+  height: 65px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+  .home img{
+    height: 30px;
+    width: auto;
+  margin-left: 25px;    
+  }
+  .logo {
+    /* Convierte el contenedor del logotipo en un contenedor flexible */
+    display: flex;
+    align-items: center; /* Centra los elementos verticalmente */
+    background-color: #ffffff;
+    margin-right: 30px;
+
+  }
+  
+  .logo img {
+    height: 50px;
+    margin-right: 10px; /* Agrega espacio a la derecha de la imagen */
+  } 
+
+.title{
+    text-align: center;
+    font-size: 33px;
+    font-family: 'Arapey', serif;
+    margin: 40px;
+}
+.chat{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+#chat-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px; /* Ajusta el ancho según tus necesidades */
+  }
+
+  #chat-form {
+    display: flex;
+    margin-top: 10px;
+  }
+
+  #user-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  #chat-form button {
+    padding: 8px 12px;
+    margin-left: 8px;
+    background-color: #096B30; /* Cambia esto según tus preferencias de color */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: hsl(211, 68%, 74%);
+    /* Cambia el color de fondo al pasar el cursor */
+    cursor: progress;
+    /* Cambia el cursor al pasar por encima del botón */
+    transition: background-color 0.5s;
+    /* Transición suave del color de fondo al pasar el cursor */
+  }
+  

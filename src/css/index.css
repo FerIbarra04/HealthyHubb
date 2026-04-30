@@ -1,0 +1,569 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+/*BOTONES 16 font-family: 'DM Sans', sans-serif;*/
+* {
+  margin: 0;
+}
+
+body {
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+header {
+  /* Convierte el encabezado en un contenedor flexible con elementos centrados */
+  display: flex;
+  justify-content: space-between;
+  /* Distribuye el espacio entre los elementos */
+  align-items: center;
+  /* Centra los elementos verticalmente */
+  background-color: white;
+  /* Fondo blanco */
+  height: 65px;
+  /*top,right,bottom,left*/
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.logo {
+  /* Convierte el contenedor del logotipo en un contenedor flexible */
+  display: flex;
+  align-items: center;
+  /* Centra los elementos verticalmente */
+  margin-left: 100px;
+}
+
+.logo img {
+  height: 60px;
+  margin-right: 10px;
+  /* Agrega espacio a la derecha de la imagen */
+}
+
+.buttons {
+  display: flex;
+}
+
+.buttons button {
+  margin-right: 100px;
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 15px;
+  color: #ffffff;
+  background-color: #096B30; /*color de boton*/
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+}
+
+button:hover {
+  background-color: hsl(211, 68%, 74%);
+  /* Cambia el color de fondo al pasar el cursor */
+  cursor: progress;
+  /* Cambia el cursor al pasar por encima del botón */
+  transition: background-color 0.5s;
+  /* Transición suave del color de fondo al pasar el cursor */
+}
+
+.paste-button {
+  position: relative;
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  padding-left: 60px;  
+}
+
+.button {
+  background-color: #ffffff;
+  color: #212121;
+  padding: 10px 15px;
+  font-size: 15px;
+  font-weight: bold;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  font-size: 13px;
+  position: absolute;
+  z-index: 1;
+  min-width: 150px;
+  background-color: #ffffff;
+  border-radius: 0px 15px 15px 15px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  margin-left: 230px;
+  text-align: start;
+}
+
+.dropdown-content a {
+  color: #000000;
+  padding: 8px 10px;
+  text-decoration: none;
+  display: block;
+  transition: 0.1s;
+}
+
+.dropdown-content a:hover {
+  background-color: #ADFFAE;
+  color: #212121;
+}
+
+.dropdown-content a:focus {
+  color: #ADFFAE;
+}
+
+.dropdown-content #top:hover {
+  border-radius: 0px 13px 0px 0px;
+}
+
+.dropdown-content #bottom:hover {
+  border-radius: 0px 0px 13px 13px;
+}
+
+.paste-button:hover button {
+  border-radius: 15px 15px 0px 0px;
+}
+
+.paste-button:hover .dropdown-content {
+  display: block;
+}
+
+/*segunda parte*/
+.container {
+  background-color: #F7F9FA;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 90vh;
+  margin-bottom: 60px;
+}
+
+.eslogan {
+  /*--------------------------*/
+  flex-direction: column;
+  width: 30%;
+  margin-left: 150px;
+}
+
+.container .eslogan h2 {
+  font-size: 60px;
+  font-family: 'Arapey', serif;
+}
+
+.container .eslogan h1 {
+  margin: 10px;
+  font-size: 35px;
+  text-align: center;
+  font-family: 'Arapey', serif;
+}
+
+.container .eslogan p {
+  font-size: 20px;
+  text-align: justify;
+  font-family: 'Belleza', sans-serif;
+}
+
+.container .eslogan .a {
+  text-align: end;
+  margin-top: 60px;
+}
+
+.container .eslogan .a h2 {
+  font-size: 20px;
+  font-family: 'Arapey', serif;
+}
+
+.container .eslogan .a .buttons button {
+  margin-left: 200px;
+  margin-top: 15px;
+}
+
+.container .div1 {
+  margin-left: 70px;
+  align-self: flex-end;
+}
+
+.container .div1 img {
+  width: auto;
+  height: 550px;
+}
+
+
+
+/* tercera parte*/
+.about {
+  height: 50px;
+  /* Ajusta la altura según tus necesidades */
+  background-color: #096B30;
+  /* Color verde */
+  border-radius: 30px 0 0 30px;
+  /* Bordes redondeados solo en la orilla izquierda */
+  width: 30%;
+  margin-left: 70%;
+}
+
+.about h2 {
+  padding: 5px;
+  font-family: 'Arapey', serif;
+  text-align: center;
+  font-size: 35px;
+  color: #ffffff;
+}
+
+.contenedor {
+  position: relative;
+  display: flex;
+}
+
+.contenedor img {
+  height: 350px;
+  width: auto;
+}
+
+.texto {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #F7F9FA;
+  padding: 40px;
+}
+
+.contenedor .texto p {
+  font-size: 20px;
+  text-align: justify;
+  font-family: 'Belleza', sans-serif;
+}
+
+
+/*Cuarta Parte*/
+.cuatro {
+  display: flex;
+  align-items: center;
+}
+
+.cuatro .text {
+  float: left;
+  height: auto;
+  width: 50%;
+  padding: 40px;
+  margin-top: 60px;
+  background-color: #F7F9FA;
+  border-radius: 15px;
+  
+}
+
+.cuatro p {
+  font-family: 'Belleza', sans-serif;
+  text-align: justify;
+  font-size: 20px;
+  padding: 10px;
+}
+
+hr {
+  border: 3px solid #E40B4B;
+  /* Define el estilo del borde de la línea */
+  margin: 0;
+  /* Ajusta el espacio alrededor de la línea según tus necesidades */
+  width: 45%;
+}
+
+.cuatro img {
+  width: 90px;
+  margin-top: 170px;
+  margin-left: -50px;
+}
+
+.cuatro h2 {
+  font-family: 'Arapey', serif;
+  text-align: center;
+  font-size: 38px;
+  color: #000000;
+  width: 20%;
+  margin-left: 150px;
+  margin-top: 80px;
+}
+
+/*CINCO*/
+.cinco {
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.cinco h2 {
+  font-family: 'Arapey', serif;
+  text-align: center;
+  font-size: 38px;
+  color: #000000;
+  width: 22%;
+  margin-left:300px;
+  margin-top: 40px;
+}
+
+.cinco .text {
+  float: right;
+  height: auto;
+  width: 70%;
+  padding: 40px;
+  background-color: #F7F9FA;
+  border-radius: 15px;
+}
+
+.cinco p {
+  font-family: 'Belleza', sans-serif;
+  text-align: justify;
+  font-size: 20px;
+  padding: 10px;
+}
+
+/*hr {
+    border: 3px solid #096B30; 
+    margin: 0; 
+  }*/
+.cinco img {
+  width: 90px;
+  margin-top: 130px;
+  margin-left: 200px;
+}
+
+
+
+
+.linea-con-texto {
+  position: relative;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.titleHH{
+  font-family: 'Arapey', serif;
+  font-size: 50px;
+  text-align: center;
+  color: #096B30;
+  background-color: #fff;
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.linea-con-texto::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  border: none;
+  border-top: 3px solid #333; /* Puedes ajustar el grosor y color de la línea según tus preferencias */
+  z-index: 0;
+}
+
+.HH{
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 45px;
+}
+
+.textoA img{
+  height: 70px;
+}
+.HH .textoA{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  width: 160px;
+  height: auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgb(25, 184, 191, .5);
+}
+.HH h2{
+  font-family: 'Arapey', serif;
+  font-size: 26px;
+  margin: 10px;
+  text-align: center;
+  color: #000000;
+}
+.HH p{
+  font-family: 'Belleza', sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+.use .use_A {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center; 
+  height: 50px;
+  background-color: #096B30;
+  border-radius: 25px; 
+  width: 30%;
+  margin: 60px auto 0; 
+}
+
+
+.use h1{
+  font-family: 'Arapey', serif;
+  text-align: center;
+  font-size: 33px;
+  color: #ffffff;
+}
+.checklist{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: justify; 
+  margin: 30px 200px 60px 200px;
+  background-color: #F7F9FA;
+  border-radius: 15px;
+  padding: 35px;
+  font-family: 'Belleza', sans-serif;
+  font-size: 20px;
+
+}
+
+/*Redes sociales*/
+.contenedor_u {
+  position: relative;
+  margin-top: 60px;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  align-items: center;
+  align-content: center;
+}
+
+.contenedor_u img {
+  width: auto;
+  height: 20%;
+}
+
+.recuadro-verde {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 50px;
+  width: 100%;
+  height: 25%;
+  background-color: #096B3080;
+}
+
+.recuadro-verde .tema {
+  flex-direction: column;
+}
+
+.recuadro-verde h2 {
+  font-family: 'Arapey', serif;
+  color: #fff;
+  /* Establece el color de texto en blanco */
+  text-align: center;
+  font-size: 35px;
+}
+
+.recuadro-verde p {
+  font-size: 20;
+  font-family: 'Belleza', sans-serif;
+  color: white;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+ul li {
+  position: relative;
+  list-style: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  background-color: #ffffff;
+  transition: 0.5s;
+}
+
+ul li:hover {
+  width: 180px;
+  box-shadow: 0, 10px, 25px rgba(0, 0, 0, 0);
+}
+
+ul li::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50px;
+  background: linear-gradient(45deg, var(--1), var(--j));
+  opacity: 0;
+  transition: 0.5s;
+}
+
+ul li:hover::before {
+  opacity: 1;
+}
+
+ul li::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 60px;
+  background: linear-gradient(45deg, var(--i), var(--j));
+  opacity: 0;
+  transition: 0.5s;
+  z-index: -1;
+  filter: blur(15px);
+}
+
+ul li:hover::after {
+  opacity: 0.5;
+}
+
+ul li i {
+  color: 777;
+  font-size: 1.75em;
+  transition: 0.5s;
+  transition-delay: 0.25s;
+}
+
+ul li:hover i {
+  transform: scale(0);
+  font-size: 10pxpx;
+  transition-delay: 0.25s;
+}
+
+ul li span {
+  position: absolute;
+}
+
+ul li .titulo {
+  color: #fff;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transform: scale(0);
+  transition: 0.5s;
+  transition-delay: 0s;
+  font-family: 'Playfair Display', serif;
+}
+
+ul li:hover .titulo {
+  transform: scale(1);
+  transition-delay: 0.25s;
+}

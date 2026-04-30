@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container_a {
+  display: flex;
+  align-items: center;
+}
+
+.container_a h1 {
+  font-family: 'Arapey', serif;
+  font-size: 65px;
+  color: #096B30;
+}
+
+.container_a img {
+  height: 70px;
+  width: auto;
+}
+
+.container_form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  height: auto;
+  background-color: #FFFF;
+  box-shadow: 0 0 20px 10px rgba(0, 106, 38, .5);
+  border-radius: 20px;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 5%;
+  padding: 40px;
+}
+
+.formulario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topic {
+  font-family: 'Arapey', serif;
+  font-size: 33px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+
+.input {
+  max-width: 180px;
+  height: 35px;
+  background-color: #05060f0a;
+  border-radius: .5rem;
+  padding: 0 1rem;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  transition: border-color .3s cubic-bezier(.25, .01, .25, 1) 0s, color .3s cubic-bezier(.25, .01, .25, 1) 0s, background .2s cubic-bezier(.25, .01, .25, 1) 0s;
+  margin-right: 20px;
+}
+
+.label {
+  display: block;
+  font-family: 'Belleza', sans-serif;
+  font-size: 18px;
+  color: #05060f99;
+  transition: color .3s cubic-bezier(.25, .01, .25, 1) 0s;
+  margin-bottom: 10px;
+}
+
+.input:hover,
+.input:focus,
+.input-group:hover .input {
+  outline: none;
+  border-color: #05060f;
+}
+
+.input-group:hover .label,
+.input:focus {
+  color: #05060fc2;
+}
+
+option {
+  font-size: 15px;
+}
+
+.objectives {
+  --text: #414856;
+  --radio: #7C96B2;
+  --radio-checked: #29f029;
+  --radio-size: 20px;
+  --border-radius: 10px;
+  font-family: 'Belleza', sans-serif;
+  font-size: 18px;
+  background: var(--background);
+  width: var(--width);
+  height: var(--height);
+  border-radius: var(--border-radius);
+  color: var(--text);
+  position: relative;
+  padding: 40px 30px;
+  display: grid;
+  grid-template-columns: auto var(--radio-size);
+  align-items: center;
+}
+
+.objectives label {
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.objectives input[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  position: relative;
+  height: var(--radio-size);
+  width: var(--radio-size);
+  outline: none;
+  margin: 3px;
+  cursor: pointer;
+  border: 2px solid var(--radio);
+  background: transparent;
+  border-radius: 50%;
+  display: grid;
+  justify-self: end;
+  justify-items: center;
+  align-items: center;
+  overflow: hidden;
+  transition: border .5s ease;
+}
+
+.objectives input[type="radio"]::before,
+.objectives input[type="radio"]::after {
+  content: "";
+  display: flex;
+  justify-self: center;
+  border-radius: 50%;
+}
+
+.objectives input[type="radio"]::before {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: var(--background);
+  z-index: 1;
+  opacity: var(--opacity, 1);
+}
+
+.objectives input[type="radio"]::after {
+  position: relative;
+  width: calc(100% /2);
+  height: calc(100% /2);
+  background: var(--radio-checked);
+  top: var(--y, 100%);
+  transition: top 0.5s cubic-bezier(0.48, 1.97, 0.5, 0.63);
+}
+
+.objectives input[type="radio"]:checked {
+  --radio: var(--radio-checked);
+}
+
+.objectives input[type="radio"]:checked::after {
+  --y: 0%;
+  animation: stretch-animate .3s ease-out .17s;
+}
+
+.objectives input[type="radio"]:checked::before {
+  --opacity: 0;
+}
+
+.objectives input[type="radio"]:checked~input[type="radio"]::after {
+  --y: -100%;
+}
+
+.objectives input[type="radio"]:not(:checked)::before {
+  --opacity: 1;
+  transition: opacity 0s linear .5s;
+}
+
+.chosse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  background-color: #e9e8e8;
+  border-radius: 15px;
+  padding: 20px;
+  width: 400px;
+  height: auto;
+  margin: 25px;
+}
+.datos{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+.foto {
+  height: 200px;
+  margin-right: 10px;
+  border-radius: 15px;
+  margin-right: 25px;
+}
+.info{
+  display: flex;
+  flex-direction: column;
+}
+.info .nombre{
+  text-align: center;
+  font-size: 28px;
+  font-family: 'Arapey', serif;
+}
+.info .descripcion{
+  text-align: center;
+  font-size: 16px;
+  font-family: 'Belleza', sans-serif;
+}
+.info .precio{
+  text-align: center;
+  font-size: 15px;
+  font-family: 'Belleza', sans-serif;
+}
+
+
+p {
+  font-family: 'Belleza', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+.ultimo{
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px;
+}
+.buttons {
+  /* Convierte el contenedor de botones en un contenedor flexible */
+  display: flex;
+  margin-top: 30px;
+}
+
+.buttons button {
+  display: inline-block;
+  padding: 10px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 15px;
+  color: #ffffff;
+  background-color: #096B30;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  box-shadow: 0 0 20px 10px rgba(0, 106, 38, .5);
+
+}
+
+button:hover {
+  background-color: hsl(211, 68%, 74%);
+  /* Cambia el color de fondo al pasar el cursor */
+  cursor: progress;
+  /* Cambia el cursor al pasar por encima del botón */
+  transition: background-color 0.5s;
+  /* Transición suave del color de fondo al pasar el cursor */
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.buttons button {
+  padding: 8px 40px;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 15px;
+  color: #ffffff;
+  background-color: #096B30;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+}
+
+button:hover {
+  background-color: hsl(211, 68%, 74%);
+  cursor: progress;
+  transition: background-color 0.5s;
+}

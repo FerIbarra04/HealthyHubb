@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+/*BOTONES 16 font-family: 'DM Sans', sans-serif;*/
+ body {
+    background-color: #F7F9FA;
+ }
+
+ .header {
+     display: flex;
+     justify-content: space-between;
+     /* Distribuye el espacio entre los elementos */
+     align-items: center;
+     /* Centra los elementos verticalmente */
+     background-color: white;
+     /* Fondo blanco */
+     height: 65px;
+     padding-top: 5px;
+     padding-bottom: 5px;
+     margin: 0%;
+ }
+
+ .home a {
+     font-size: 20px;
+     background-color: #ffffff;
+     font-family: 'Arapey', serif;
+     margin-left: 10px;
+     margin-left: 30px;
+
+ }
+
+ .logo {
+     /* Convierte el contenedor del logotipo en un contenedor flexible */
+     display: flex;
+     align-items: center;
+     /* Centra los elementos verticalmente */
+     background-color: #ffffff;
+     margin-right: 30px;
+
+ }
+
+ .logo img {
+     height: 50px;
+     margin-right: 10px;
+     /* Agrega espacio a la derecha de la imagen */
+ }
+
+.title {
+    font-size: 33px;
+    font-family: 'Arapey', serif;
+    color: #096B30;
+    text-align: center;
+}
+
+.linea {
+    border: 2px solid #000;
+    width: 100%;
+    margin: 10px 0;
+}
+.topic{
+    font-family: 'Arapey', serif;
+    font-size: 20px;
+  }
+  .informacion{
+    font-family: 'Belleza', sans-serif;
+    margin-left: 10px;
+    font-size: 20px;
+
+  }
+  .wr-history-container{
+    display: flex;
+    flex-direction: row;
+    margin-left: 70px;
+    margin-top: 20px;
+  }
+  .wr-entry {
+    margin-bottom: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Agrega sombra */
+    width: 250px;
+    border-radius: 15px;
+    margin-right:   20px;
+}
+
+.wr-history-containerDos{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.wr-entryDos{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Agrega sombra */
+    border-radius: 15px;
+    width: 400px;
+}
+.Dos{
+    margin-right: 25px;
+}
+
+.historial-container {
+    display: flex;
+    flex-wrap: nowrap; /* Evita que se envuelva a la siguiente línea */
+    overflow-x: auto; /* Agrega una barra de desplazamiento horizontal si es necesario */
+}

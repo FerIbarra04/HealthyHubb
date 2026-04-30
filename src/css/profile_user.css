@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+/*BOTONES 16 font-family: 'DM Sans', sans-serif;*/
+
+*{
+  margin: 0%;
+}
+body {
+  background-color: #F4F4F4; /* Cambia el color de fondo del cuerpo a gris claro */
+
+}
+
+.header {
+  display: flex;
+  justify-content: space-between; /* Distribuye el espacio entre los elementos */
+  align-items: center; /* Centra los elementos verticalmente */
+  background-color: white; /* Fondo blanco */
+  height: 70px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-bottom-right-radius: 20px; /* Radio de 10 píxeles para la esquina inferior derecha */
+  border-bottom-left-radius: 20px; /* Radio de 10 píxeles para la esquina inferior izquierda */
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2); 
+
+}
+.home img{
+  height: 30px;
+  width: auto;
+  margin-left: 25px;    
+}
+  .logo {
+    display: flex;
+    align-items: center; 
+    background-color: #ffffff;
+    margin-right: 30px;
+
+  }
+  .logo img {
+    height: 45px;
+  }  
+
+.cuerpo{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  align-content: center;
+}
+  .firstInf{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 20%;
+    padding: 25px;
+    border-radius: 16px;
+    margin: 40px 0 40px 45px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  }
+  .a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .titleFI{
+    font-family: 'Arapey', serif;
+    font-size: 33px;
+    margin: 0 0 15px 0;
+  }
+ 
+
+  .datesUsr{
+    margin: 15px 20px 15px 20px;
+  }
+  .topic{
+    font-family: 'Arapey', serif;
+    font-size: 22px;
+    margin: 5px;
+  }
+  .informacion{
+    font-family: 'Belleza', sans-serif;
+    font-size: 20px;
+  }
+  /*Comments*/
+  .datesUsr  .c {
+    text-align: center;
+    background-color: #F4F4F4;
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+
+  .contentWR{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+  }
+  .smile{
+    height: 23px;
+    margin-right: 5px;
+  }
+  .titleWR{
+    font-family: 'Arapey', serif;
+    font-size: 23px;
+    margin-bottom: 5px;
+
+  }
+  /*Accion para formulatio desplegable*/
+
+  /* Estilos para el formulario */
+  .formulario {
+    overflow: hidden; /* Ocultar el contenido que desborda */
+    max-height: 0; /* Altura máxima inicialmente 0 */
+    transition: max-height 0.8s ease; /* Transición de altura */
+    width: 250px;
+    border-radius: 16px;
+    background-color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 0 15px 0 15px;
+  }
+  .input {
+    border: 2px solid transparent;
+    width: 15em;
+    height: 2.5em;
+    padding-left: 0.8em;
+    outline: none;
+    overflow: hidden;
+    background-color: #F3F3F3;
+    border-radius: 10px;
+    transition: all 0.5s;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.input:hover,
+.input:focus {
+    border: 2px solid #4A9DEC;
+    box-shadow: 0px 0px 0px 7px rgb(74, 157, 236, 20%);
+    background-color: white;
+}
+
+
+  .mostrando {
+    max-height: 500px; /* Altura máxima cuando se muestra */
+  }
+  .btn {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    align-content: flex-end;
+  }
+  
+  .btn button {
+    display: inline-block;
+    margin: 10px 0 10px 0;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    color: #ffffff;
+    background-color: #E40B4B; /*color de boton*/
+    font-family: 'DM Sans', sans-serif;
+    border: none;
+  }
+  
+  button:hover {
+    background-color: hsl(211, 68%, 74%);
+    /* Cambia el color de fondo al pasar el cursor */
+    cursor: progress;
+    /* Cambia el cursor al pasar por encima del botón */
+    transition: background-color 0.5s;
+    /* Transición suave del color de fondo al pasar el cursor */
+  }
+
+  /*-----------------------------------------------------------------------*/
+  .buttons {
+    display: flex;
+  }
+  
+  .buttons button {
+    margin-right: 100px;
+    display: inline-block;
+    padding: 10px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    color: #ffffff;
+    background-color: #096B30; /*color de boton*/
+    font-family: 'DM Sans', sans-serif;
+    border: none;
+  }
+  
+  button:hover {
+    background-color: hsl(211, 68%, 74%);
+    /* Cambia el color de fondo al pasar el cursor */
+    cursor: progress;
+    /* Cambia el cursor al pasar por encima del botón */
+    transition: background-color 0.5s;
+    /* Transición suave del color de fondo al pasar el cursor */
+  }
+  /*form content
+  */
+/*Informacion DR*/
+  .c {
+    text-align: center;
+    padding: 30px 0 25px 0;
+  }
+  
+  .c .name{
+    font-size: 30px;
+    font-family: 'Arapey', serif;
+  }
+  .c .myName{
+    font-size: 28px;
+    font-family: 'Belleza', sans-serif;
+  }
+  
+  .c img {
+    width: 150px;
+    border-radius: 50%;
+  }
+  
+  
+
+

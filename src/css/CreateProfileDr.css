@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey&display=swap');
+/*titulos 33 font-family: 'Arapey', serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+/*texto 18 font-family: 'Belleza', sans-serif;*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300&display=swap');
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    height: 95vh;
+    flex-direction: column;
+}
+
+
+.topic {
+    font-family: 'Arapey', serif;
+    font-size: 40px;
+    text-align: center;
+
+}
+
+.formulario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.input {
+  max-width: 180px;
+  height: 35px;
+  background-color: #05060f0a;
+  border-radius: .5rem;
+  padding: 0 1rem;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  transition: border-color .3s cubic-bezier(.25, .01, .25, 1) 0s, color .3s cubic-bezier(.25, .01, .25, 1) 0s, background .2s cubic-bezier(.25, .01, .25, 1) 0s;
+  margin-right: 20px;
+}
+
+.label {
+  display: block;
+  font-family: 'Belleza', sans-serif;
+  font-size: 18px;
+  color: #05060f99;
+  transition: color .3s cubic-bezier(.25, .01, .25, 1) 0s;
+  margin-bottom: 10px;
+}
+.input-group{
+    margin: 10px;
+}
+.input:hover,
+.input:focus,
+.input-group:hover .input {
+  outline: none;
+  border-color: #05060f;
+}
+
+.input-group:hover .label,
+.input:focus {
+  color: #05060fc2;
+}
+
+
+.hola{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+.chosse {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  background-color: #e9e8e8;
+  border-radius: 15px;
+  padding: 25px;
+  width: 450px;
+  height: auto;
+  margin: 10px;
+}
+.datos{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+.foto {
+  height: 200px;
+  margin-right: 10px;
+  border-radius: 15px;
+  margin-right: 25px;
+}
+.info{
+  display: flex;
+  flex-direction: column;
+}
+
+.info .precio{
+  text-align: center;
+  font-size: 15px;
+  font-family: 'Belleza', sans-serif;
+}
+
+
+p {
+  font-family: 'Belleza', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.buttons {
+  /* Convierte el contenedor de botones en un contenedor flexible */
+  display: flex;
+  margin-top: 30px;
+}
+
+.buttons button {
+  display: inline-block;
+  padding: 10px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 15px;
+  color: #ffffff;
+  background-color: #096B30;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  box-shadow: 0 0 20px 10px rgba(0, 106, 38, .5);
+
+}
+
+button:hover {
+  background-color: hsl(211, 68%, 74%);
+  /* Cambia el color de fondo al pasar el cursor */
+  cursor: progress;
+  /* Cambia el cursor al pasar por encima del botón */
+  transition: background-color 0.5s;
+  /* Transición suave del color de fondo al pasar el cursor */
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.buttons button {
+  padding: 8px 40px;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 15px;
+  color: #ffffff;
+  background-color: #096B30;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+}
+
+button:hover {
+  background-color: hsl(211, 68%, 74%);
+  cursor: progress;
+  transition: background-color 0.5s;
+}

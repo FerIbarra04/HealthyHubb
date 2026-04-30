@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css\chat.css">
+  <title>Chat con OpenAI</title>
+</head>
+<body>
+  <header class="header">  
+    <div class="home">
+        <a href="homeCl.php">
+          <img src="img\casa.png">
+        </a>
+    </div>
+    <div class="logo">
+        <a href="homeCl.html">
+            <img src="img\logoH.png" alt="HealthyHub Logo">
+        </a>
+    </div>
+  </header>
+
+<h1 class="title">Chat con OpenAI GPT-3.5-turbo</h1>
+  <section class="chat">
+    <div id="chat-container">
+      <div id="chat-messages"></div>
+      <form id="chat-form">
+        <input type="text" id="user-input" placeholder="Ingresa tu mensaje" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
